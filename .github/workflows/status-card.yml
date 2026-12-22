@@ -1,0 +1,46 @@
+name: Refresh status card
+
+on:
+  schedule:
+    - cron: '41 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/scripts/status-card.mjs', '.github/workflows/status-card.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: status-card
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # the picture lives on its own branch, so the refreshes do not fill the history of main
+      - uses: actions/checkout@v4
+        with:
+          ref: status
+          path: out
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Draw the card
+        run: node .github/scripts/status-card.mjs out/status.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CARD_USER: Claniel
+      - name: Commit only when something changed
+        working-directory: out
+        run: |
+          if git diff --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Refresh status card"
+          git push

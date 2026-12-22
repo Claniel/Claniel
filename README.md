@@ -4,4 +4,6 @@
 
 ### Everything is possible. It just hasn't been coded yet.
 
+<img src="https://raw.githubusercontent.com/Claniel/Claniel/status/status.svg" alt="GitHub status, merged pull requests and most used languages" width="100%">
+
 </div>
