@@ -4,6 +4,6 @@
 
 ### Everything is possible. It just hasn't been coded yet.
 
-<img src="https://raw.githubusercontent.com/Claniel/Claniel/status/status.svg" alt="GitHub status, merged pull requests, contribution streaks and most used languages" width="100%">
+<a href="https://github.com/Claniel?tab=repositories"><img src="https://raw.githubusercontent.com/Claniel/Claniel/status/skyline.svg" alt="My last 30 days on GitHub as a night city, with my status, pull requests, streaks and languages" width="100%"></a>
 
 </div>

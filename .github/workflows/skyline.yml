@@ -1,4 +1,4 @@
-name: Refresh status card
+name: Refresh the skyline
 
 on:
   schedule:
@@ -6,13 +6,13 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/scripts/status-card.mjs', '.github/workflows/status-card.yml']
+    paths: ['.github/scripts/**', '.github/workflows/skyline.yml']
 
 permissions:
   contents: write
 
 concurrency:
-  group: status-card
+  group: skyline
   cancel-in-progress: false
 
 jobs:
@@ -28,19 +28,20 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Draw the card
-        run: node .github/scripts/status-card.mjs out/status.svg
+      - name: Draw the skyline
+        run: node .github/scripts/skyline.mjs out/skyline.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           CARD_USER: Claniel
       - name: Commit only when something changed
         working-directory: out
         run: |
-          if git diff --quiet; then
+          git add skyline.svg
+          if git diff --cached --quiet; then
             echo "Nothing changed."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Refresh status card"
+          git commit -m "Refresh the skyline"
           git push
