@@ -239,7 +239,7 @@ function draw({ status, merged, elsewhere, own, days, languages }, fonts) {
     @media (prefers-reduced-motion: reduce) { .lit, .eyes { animation: none; } }
   </style>
   <rect width="${W}" height="${H}" fill="url(#sky)"/>
-  <circle cx="${moon.x}" cy="${moon.y}" r="128" fill="url(#glow)"/>
+  <circle cx="${moon.x}" cy="${moon.y}" r="${Math.min(128, moon.y)}" fill="url(#glow)"/>
   <circle cx="${moon.x}" cy="${moon.y}" r="58" fill="url(#face)"/>
   <g fill="#7b2fe0" opacity=".28"><circle cx="${moon.x - 24}" cy="${moon.y - 22}" r="11"/><circle cx="${moon.x + 27}" cy="${moon.y - 30}" r="7"/><circle cx="${moon.x + 33}" cy="${moon.y + 8}" r="12"/><circle cx="${moon.x - 36}" cy="${moon.y + 12}" r="7"/></g>
   <path d="${far()}" class="far"/>
