@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 372" width="680" height="372" role="img" aria-label="Claniel: 🎯 Focusing. 85 merged PRs, 11 in other repos, 7 projects helped, 18 own projects. Python, HTML, JavaScript, Java, Kotlin.">
-  <title>Claniel: 🎯 Focusing. 85 merged PRs, 11 in other repos, 7 projects helped, 18 own projects. Python, HTML, JavaScript, Java, Kotlin.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 372" width="680" height="372" role="img" aria-label="Claniel: 🎯 Focusing. 86 merged PRs, 11 in other repos, 7 projects helped, 18 own projects. Python, HTML, JavaScript, Java, Kotlin.">
+  <title>Claniel: 🎯 Focusing. 86 merged PRs, 11 in other repos, 7 projects helped, 18 own projects. Python, HTML, JavaScript, Java, Kotlin.</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0614"/><stop offset="1" stop-color="#150a28"/></linearGradient>
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c3aed"/><stop offset=".5" stop-color="#c084fc"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
@@ -23,7 +23,7 @@
   <text x="340" y="31" class="bar" text-anchor="middle">claniel ~ status</text>
   <path d="M2 48H678" stroke="#4c1d95" stroke-width="1"/>
   <text x="32" y="92" class="line"><tspan class="ps">&gt;</tspan> 🎯 Focusing<tspan class="cursor" dx="6">▌</tspan></text>
-  <text x="103" y="176" class="num" text-anchor="middle">85</text><text x="103" y="204" class="label" text-anchor="middle">merged PRs</text>
+  <text x="103" y="176" class="num" text-anchor="middle">86</text><text x="103" y="204" class="label" text-anchor="middle">merged PRs</text>
   <text x="261" y="176" class="num" text-anchor="middle">11</text><text x="261" y="204" class="label" text-anchor="middle">in other repos</text>
   <text x="419" y="176" class="num" text-anchor="middle">7</text><text x="419" y="204" class="label" text-anchor="middle">projects helped</text>
   <text x="577" y="176" class="num" text-anchor="middle">18</text><text x="577" y="204" class="label" text-anchor="middle">own projects</text>
