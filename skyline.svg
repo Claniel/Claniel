@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 484" width="680" height="484" role="img" aria-label="Claniel is 🎯 Focusing. 204 merged pull requests, 125 in 106 other projects, 23 projects of my own, 6 days current streak, 6 days longest streak, 532 contributions in one day. Languages: Python, HTML, JavaScript, Java, Kotlin.">
-  <title>Claniel is 🎯 Focusing. 204 merged pull requests, 125 in 106 other projects, 23 projects of my own, 6 days current streak, 6 days longest streak, 532 contributions in one day. Languages: Python, HTML, JavaScript, Java, Kotlin.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 484" width="680" height="484" role="img" aria-label="Claniel is 🎯 Focusing. 205 merged pull requests, 126 in 107 other projects, 23 projects of my own, 7 days current streak, 7 days longest streak, 534 contributions in one day. Languages: Python, HTML, JavaScript, Java, Kotlin.">
+  <title>Claniel is 🎯 Focusing. 205 merged pull requests, 126 in 107 other projects, 23 projects of my own, 7 days current streak, 7 days longest streak, 534 contributions in one day. Languages: Python, HTML, JavaScript, Java, Kotlin.</title>
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#030106"/><stop offset=".62" stop-color="#19053a"/><stop offset=".63" stop-color="#0a0415"/><stop offset="1" stop-color="#030106"/></linearGradient>
     <radialGradient id="glow"><stop offset=".45" stop-color="#a855f7" stop-opacity=".5"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
@@ -32,37 +32,37 @@
   <circle cx="596" cy="112" r="58" fill="url(#face)"/>
   <g fill="#7b2fe0" opacity=".28"><circle cx="572" cy="90" r="11"/><circle cx="623" cy="82" r="7"/><circle cx="629" cy="120" r="12"/><circle cx="560" cy="124" r="7"/></g>
   <path d="M0 306V257H27V211H61V263H88V260H110V239H131V226H168V254H199V243H233V219H264V258H305V220H324V243H349V209H367V219H408V213H434V255H453V256H485V242H508V230H542V209H559V260H577V254H604V214H623V256H658V222H680V306z" class="far"/>
-  <rect x="16" y="289" width="18" height="17" class="off"/>
-  <rect x="38" y="289" width="17" height="17" class="off"/>
-  <rect x="59" y="282" width="18" height="24" class="off"/>
-  <rect x="81" y="286" width="18" height="20" class="off"/>
-  <rect x="102" y="292" width="19" height="14" class="off"/>
-  <rect x="124" y="281" width="20" height="25" class="off"/>
+  <rect x="16" y="289" width="17" height="17" class="off"/>
+  <rect x="38" y="282" width="18" height="24" class="off"/>
+  <rect x="59" y="286" width="18" height="20" class="off"/>
+  <rect x="81" y="292" width="19" height="14" class="off"/>
+  <rect x="102" y="281" width="20" height="25" class="off"/>
+  <rect x="124" y="279" width="20" height="27" class="off"/>
   <rect x="145" y="279" width="20" height="27" class="off"/>
-  <rect x="167" y="279" width="20" height="27" class="off"/>
-  <rect x="188" y="290" width="21" height="16" class="off"/>
-  <rect x="210" y="280" width="21" height="26" class="off"/>
-  <rect x="234" y="285" width="17" height="21" class="off"/>
-  <rect x="254" y="289" width="19" height="17" class="off"/>
-  <rect x="276" y="292" width="19" height="14" class="off"/>
-  <rect x="298" y="282" width="19" height="24" class="off"/>
-  <rect x="319" y="282" width="20" height="24" class="off"/>
-  <rect x="342" y="284" width="18" height="22" class="off"/>
-  <rect x="363" y="261" width="20" height="45" class="wall"/><path d="M363.5 306V261.5h19" class="edge"/><path d="M371.5 268h3v4h-3zM377.3 268h3v4h-3zM365.8 277h3v4h-3zM365.8 286h3v4h-3zM371.5 286h3v4h-3zM377.3 286h3v4h-3zM365.8 295h3v4h-3zM377.3 295h3v4h-3z" class="lit" style="animation-delay:0.95s"/>
-  <rect x="385" y="287" width="19" height="19" class="off"/>
-  <rect x="408" y="284" width="17" height="22" class="off"/>
-  <rect x="429" y="279" width="17" height="27" class="off"/>
-  <rect x="450" y="287" width="20" height="19" class="off"/>
-  <rect x="472" y="261" width="19" height="45" class="wall"/><path d="M472.5 306V261.5h18" class="edge"/><path d="M474.5 268h3v4h-3zM485.5 268h3v4h-3zM474.5 277h3v4h-3zM485.5 277h3v4h-3zM474.5 295h3v4h-3zM485.5 295h3v4h-3z" class="lit" style="animation-delay:1.20s"/>
-  <rect x="494" y="246" width="18" height="60" class="wall"/><path d="M494.5 306V246.5h17" class="edge"/><rect x="498" y="239" width="10" height="7" class="wall"/><path d="M496.3 253h3v4h-3zM501.5 253h3v4h-3zM496.3 262h3v4h-3zM506.8 262h3v4h-3zM501.5 271h3v4h-3zM506.8 271h3v4h-3zM496.3 280h3v4h-3zM501.5 289h3v4h-3zM506.8 289h3v4h-3z" class="lit" style="animation-delay:1.25s"/>
-  <rect x="515" y="287" width="20" height="19" class="off"/>
-  <rect x="536" y="222" width="20" height="84" class="wall"/><path d="M536.5 306V222.5h19" class="edge"/><path d="M538.8 229h3v4h-3zM544.5 229h3v4h-3zM550.3 238h3v4h-3zM538.8 247h3v4h-3zM544.5 247h3v4h-3zM538.8 256h3v4h-3zM544.5 256h3v4h-3zM550.3 256h3v4h-3zM550.3 265h3v4h-3zM538.8 274h3v4h-3zM544.5 274h3v4h-3zM550.3 274h3v4h-3zM544.5 283h3v4h-3zM538.8 292h3v4h-3z" class="lit" style="animation-delay:1.35s"/>
-  <rect x="560" y="232" width="17" height="74" class="wall"/><path d="M560.5 306V232.5h16" class="edge"/><path d="M563.7 239h3v4h-3zM570.3 239h3v4h-3zM563.7 248h3v4h-3zM570.3 248h3v4h-3zM563.7 266h3v4h-3zM570.3 266h3v4h-3zM563.7 275h3v4h-3zM570.3 275h3v4h-3zM563.7 284h3v4h-3zM570.3 284h3v4h-3z" class="lit" style="animation-delay:1.40s"/>
-  <rect x="580" y="215" width="20" height="91" class="wall"/><path d="M580.5 306V215.5h19" class="edge"/><path d="M582.8 222h3v4h-3zM588.5 222h3v4h-3zM594.3 222h3v4h-3zM582.8 231h3v4h-3zM588.5 231h3v4h-3zM582.8 240h3v4h-3zM588.5 240h3v4h-3zM594.3 240h3v4h-3zM582.8 249h3v4h-3zM588.5 249h3v4h-3zM582.8 258h3v4h-3zM588.5 258h3v4h-3zM594.3 258h3v4h-3zM582.8 267h3v4h-3zM588.5 267h3v4h-3zM582.8 276h3v4h-3zM588.5 276h3v4h-3zM582.8 285h3v4h-3z" class="lit" style="animation-delay:1.45s"/>
-  <rect x="602" y="201" width="19" height="105" class="wall"/><path d="M602.5 306V201.5h18" class="edge"/><rect x="606" y="194" width="11" height="7" class="wall"/><path d="M615.5 208h3v4h-3zM604.5 217h3v4h-3zM610.0 217h3v4h-3zM615.5 217h3v4h-3zM604.5 226h3v4h-3zM610.0 226h3v4h-3zM615.5 226h3v4h-3zM604.5 235h3v4h-3zM610.0 235h3v4h-3zM615.5 235h3v4h-3zM604.5 244h3v4h-3zM610.0 244h3v4h-3zM610.0 253h3v4h-3zM615.5 253h3v4h-3zM604.5 262h3v4h-3zM610.0 262h3v4h-3zM615.5 262h3v4h-3zM604.5 271h3v4h-3zM610.0 271h3v4h-3zM615.5 271h3v4h-3zM604.5 280h3v4h-3zM615.5 280h3v4h-3zM604.5 289h3v4h-3zM610.0 289h3v4h-3zM615.5 289h3v4h-3z" class="lit" style="animation-delay:1.50s"/>
-  <rect x="624" y="156" width="18" height="150" class="wall"/><path d="M624.5 306V156.5h17" class="edge"/><path d="M626.3 163h3v4h-3zM631.5 163h3v4h-3zM631.5 172h3v4h-3zM626.3 181h3v4h-3zM631.5 181h3v4h-3zM636.8 181h3v4h-3zM631.5 190h3v4h-3zM631.5 199h3v4h-3zM636.8 199h3v4h-3zM631.5 208h3v4h-3zM636.8 217h3v4h-3zM626.3 226h3v4h-3zM631.5 226h3v4h-3zM626.3 235h3v4h-3zM636.8 235h3v4h-3zM626.3 244h3v4h-3zM631.5 244h3v4h-3zM636.8 244h3v4h-3zM631.5 253h3v4h-3zM636.8 253h3v4h-3zM626.3 262h3v4h-3zM631.5 262h3v4h-3zM636.8 262h3v4h-3zM626.3 271h3v4h-3zM631.5 271h3v4h-3zM636.8 271h3v4h-3zM626.3 280h3v4h-3zM636.8 280h3v4h-3zM626.3 289h3v4h-3zM636.8 289h3v4h-3z" class="lit" style="animation-delay:1.55s"/>
-  <rect x="645" y="146" width="20" height="160" class="wall"/><path d="M645.5 306V146.5h19" class="edge"/><path d="M647.8 153h3v4h-3zM653.5 153h3v4h-3zM659.3 153h3v4h-3zM647.8 162h3v4h-3zM653.5 162h3v4h-3zM659.3 171h3v4h-3zM653.5 180h3v4h-3zM659.3 180h3v4h-3zM647.8 189h3v4h-3zM659.3 189h3v4h-3zM647.8 198h3v4h-3zM653.5 198h3v4h-3zM659.3 198h3v4h-3zM659.3 207h3v4h-3zM647.8 216h3v4h-3zM653.5 216h3v4h-3zM653.5 225h3v4h-3zM659.3 225h3v4h-3zM647.8 234h3v4h-3zM653.5 234h3v4h-3zM659.3 234h3v4h-3zM647.8 243h3v4h-3zM653.5 243h3v4h-3zM659.3 243h3v4h-3zM647.8 252h3v4h-3zM653.5 252h3v4h-3zM659.3 252h3v4h-3zM647.8 261h3v4h-3zM659.3 261h3v4h-3zM647.8 270h3v4h-3zM653.5 270h3v4h-3zM659.3 270h3v4h-3zM647.8 279h3v4h-3zM653.5 279h3v4h-3zM659.3 279h3v4h-3zM647.8 288h3v4h-3zM653.5 288h3v4h-3zM659.3 288h3v4h-3zM647.8 297h3v4h-3zM653.5 297h3v4h-3z" class="lit" style="animation-delay:1.60s"/>
-  <g transform="translate(655 146)">
+  <rect x="167" y="290" width="21" height="16" class="off"/>
+  <rect x="188" y="280" width="21" height="26" class="off"/>
+  <rect x="212" y="285" width="17" height="21" class="off"/>
+  <rect x="233" y="289" width="19" height="17" class="off"/>
+  <rect x="254" y="292" width="19" height="14" class="off"/>
+  <rect x="276" y="282" width="19" height="24" class="off"/>
+  <rect x="297" y="282" width="20" height="24" class="off"/>
+  <rect x="320" y="284" width="18" height="22" class="off"/>
+  <rect x="341" y="261" width="20" height="45" class="wall"/><path d="M341.5 306V261.5h19" class="edge"/><path d="M349.5 268h3v4h-3zM355.3 268h3v4h-3zM343.8 277h3v4h-3zM343.8 286h3v4h-3zM349.5 286h3v4h-3zM355.3 286h3v4h-3zM343.8 295h3v4h-3zM355.3 295h3v4h-3z" class="lit" style="animation-delay:0.90s"/>
+  <rect x="363" y="287" width="19" height="19" class="off"/>
+  <rect x="386" y="284" width="17" height="22" class="off"/>
+  <rect x="408" y="279" width="17" height="27" class="off"/>
+  <rect x="428" y="287" width="20" height="19" class="off"/>
+  <rect x="450" y="261" width="19" height="45" class="wall"/><path d="M450.5 306V261.5h18" class="edge"/><path d="M452.5 268h3v4h-3zM463.5 268h3v4h-3zM452.5 277h3v4h-3zM463.5 277h3v4h-3zM452.5 295h3v4h-3zM463.5 295h3v4h-3z" class="lit" style="animation-delay:1.15s"/>
+  <rect x="472" y="246" width="18" height="60" class="wall"/><path d="M472.5 306V246.5h17" class="edge"/><rect x="476" y="239" width="10" height="7" class="wall"/><path d="M474.3 253h3v4h-3zM479.5 253h3v4h-3zM474.3 262h3v4h-3zM484.8 262h3v4h-3zM479.5 271h3v4h-3zM484.8 271h3v4h-3zM474.3 280h3v4h-3zM479.5 289h3v4h-3zM484.8 289h3v4h-3z" class="lit" style="animation-delay:1.20s"/>
+  <rect x="493" y="287" width="20" height="19" class="off"/>
+  <rect x="515" y="222" width="20" height="84" class="wall"/><path d="M515.5 306V222.5h19" class="edge"/><path d="M517.8 229h3v4h-3zM523.5 229h3v4h-3zM529.3 238h3v4h-3zM517.8 247h3v4h-3zM523.5 247h3v4h-3zM517.8 256h3v4h-3zM523.5 256h3v4h-3zM529.3 256h3v4h-3zM529.3 265h3v4h-3zM517.8 274h3v4h-3zM523.5 274h3v4h-3zM529.3 274h3v4h-3zM523.5 283h3v4h-3zM517.8 292h3v4h-3z" class="lit" style="animation-delay:1.30s"/>
+  <rect x="538" y="232" width="17" height="74" class="wall"/><path d="M538.5 306V232.5h16" class="edge"/><path d="M541.7 239h3v4h-3zM548.3 239h3v4h-3zM541.7 248h3v4h-3zM548.3 248h3v4h-3zM541.7 266h3v4h-3zM548.3 266h3v4h-3zM541.7 275h3v4h-3zM548.3 275h3v4h-3zM541.7 284h3v4h-3zM548.3 284h3v4h-3z" class="lit" style="animation-delay:1.35s"/>
+  <rect x="558" y="215" width="20" height="91" class="wall"/><path d="M558.5 306V215.5h19" class="edge"/><path d="M560.8 222h3v4h-3zM566.5 222h3v4h-3zM572.3 222h3v4h-3zM560.8 231h3v4h-3zM566.5 231h3v4h-3zM560.8 240h3v4h-3zM566.5 240h3v4h-3zM572.3 240h3v4h-3zM560.8 249h3v4h-3zM566.5 249h3v4h-3zM560.8 258h3v4h-3zM566.5 258h3v4h-3zM572.3 258h3v4h-3zM560.8 267h3v4h-3zM566.5 267h3v4h-3zM560.8 276h3v4h-3zM566.5 276h3v4h-3zM560.8 285h3v4h-3z" class="lit" style="animation-delay:1.40s"/>
+  <rect x="580" y="201" width="19" height="105" class="wall"/><path d="M580.5 306V201.5h18" class="edge"/><rect x="584" y="194" width="11" height="7" class="wall"/><path d="M593.5 208h3v4h-3zM582.5 217h3v4h-3zM588.0 217h3v4h-3zM593.5 217h3v4h-3zM582.5 226h3v4h-3zM588.0 226h3v4h-3zM593.5 226h3v4h-3zM582.5 235h3v4h-3zM588.0 235h3v4h-3zM593.5 235h3v4h-3zM582.5 244h3v4h-3zM588.0 244h3v4h-3zM588.0 253h3v4h-3zM593.5 253h3v4h-3zM582.5 262h3v4h-3zM588.0 262h3v4h-3zM593.5 262h3v4h-3zM582.5 271h3v4h-3zM588.0 271h3v4h-3zM593.5 271h3v4h-3zM582.5 280h3v4h-3zM593.5 280h3v4h-3zM582.5 289h3v4h-3zM588.0 289h3v4h-3zM593.5 289h3v4h-3z" class="lit" style="animation-delay:1.45s"/>
+  <rect x="603" y="157" width="18" height="149" class="wall"/><path d="M603.5 306V157.5h17" class="edge"/><path d="M605.3 164h3v4h-3zM610.5 164h3v4h-3zM610.5 173h3v4h-3zM605.3 182h3v4h-3zM610.5 182h3v4h-3zM615.8 182h3v4h-3zM610.5 191h3v4h-3zM610.5 200h3v4h-3zM615.8 200h3v4h-3zM610.5 209h3v4h-3zM615.8 218h3v4h-3zM605.3 227h3v4h-3zM610.5 227h3v4h-3zM605.3 236h3v4h-3zM615.8 236h3v4h-3zM605.3 245h3v4h-3zM610.5 245h3v4h-3zM615.8 245h3v4h-3zM610.5 254h3v4h-3zM615.8 254h3v4h-3zM605.3 263h3v4h-3zM610.5 263h3v4h-3zM615.8 263h3v4h-3zM605.3 272h3v4h-3zM610.5 272h3v4h-3zM615.8 272h3v4h-3zM605.3 281h3v4h-3zM615.8 281h3v4h-3zM605.3 290h3v4h-3zM615.8 290h3v4h-3z" class="lit" style="animation-delay:1.50s"/>
+  <rect x="623" y="146" width="20" height="160" class="wall"/><path d="M623.5 306V146.5h19" class="edge"/><path d="M625.8 153h3v4h-3zM631.5 153h3v4h-3zM637.3 153h3v4h-3zM625.8 162h3v4h-3zM631.5 162h3v4h-3zM637.3 171h3v4h-3zM631.5 180h3v4h-3zM637.3 180h3v4h-3zM625.8 189h3v4h-3zM637.3 189h3v4h-3zM625.8 198h3v4h-3zM631.5 198h3v4h-3zM637.3 198h3v4h-3zM637.3 207h3v4h-3zM625.8 216h3v4h-3zM631.5 216h3v4h-3zM631.5 225h3v4h-3zM637.3 225h3v4h-3zM625.8 234h3v4h-3zM631.5 234h3v4h-3zM637.3 234h3v4h-3zM625.8 243h3v4h-3zM631.5 243h3v4h-3zM637.3 243h3v4h-3zM625.8 252h3v4h-3zM631.5 252h3v4h-3zM637.3 252h3v4h-3zM625.8 261h3v4h-3zM637.3 261h3v4h-3zM625.8 270h3v4h-3zM631.5 270h3v4h-3zM637.3 270h3v4h-3zM625.8 279h3v4h-3zM631.5 279h3v4h-3zM637.3 279h3v4h-3zM625.8 288h3v4h-3zM631.5 288h3v4h-3zM637.3 288h3v4h-3zM625.8 297h3v4h-3zM631.5 297h3v4h-3z" class="lit" style="animation-delay:1.55s"/>
+  <rect x="646" y="248" width="19" height="58" class="wall"/><path d="M646.5 306V248.5h18" class="edge"/><path d="M656 248v-13" class="wire"/><path d="M648.5 255h3v4h-3zM654.0 255h3v4h-3zM659.5 255h3v4h-3zM659.5 264h3v4h-3zM648.5 273h3v4h-3zM654.0 273h3v4h-3zM648.5 282h3v4h-3zM654.0 282h3v4h-3zM659.5 291h3v4h-3z" class="lit" style="animation-delay:1.60s"/>
+  <g transform="translate(633 146)">
     <path d="M-13 0C-15-12-11-21-7-26C-10-31-10-37-9-46L-3.5-40.5Q0-41.5 3.5-40.5L9-46C10-37 10-31 7-26C11-21 15-12 13 0Z" class="cat"/>
     <path d="M11-2C20-1 21 7 18 15C17 19 19 22 22 21" class="tail"/>
     <g class="eyes"><path d="M-6.5-34.5L-1.5-32Q-4-29.5-6.5-34.5ZM6.5-34.5L1.5-32Q4-29.5 6.5-34.5Z"/></g>
@@ -70,6 +70,6 @@
   <text x="26" y="56" class="now" text-anchor="start">🎯 Focusing</text><text x="26" y="87" class="hint" text-anchor="start">My last 30 days on GitHub.</text><text x="26" y="109" class="hint" text-anchor="start">The busier the day, the taller the building.</text>
   <rect x="0.0" y="306" width="371.8" height="7" fill="#b14bff"/><rect x="371.3" y="306" width="125.7" height="7" fill="#5b5cf0"/><rect x="496.5" y="306" width="78.4" height="7" fill="#ecdcff"/><rect x="574.4" y="306" width="55.3" height="7" fill="#f06be8"/><rect x="629.2" y="306" width="51.3" height="7" fill="#5a1fb0"/>
   <text x="340" y="342" class="langs" text-anchor="middle"><tspan fill="#b14bff">Python</tspan> 50%<tspan fill="#8f97ff" dx="17">HTML</tspan> 17%<tspan fill="#ecdcff" dx="17">JavaScript</tspan> 11%<tspan fill="#f06be8" dx="17">Java</tspan> 7%<tspan fill="#a47be8" dx="17">Kotlin</tspan> 7%</text>
-  <text x="72" y="394" class="n" text-anchor="end">204</text><text x="83" y="394" class="fact">merged pull requests</text><text x="72" y="427" class="n" text-anchor="end">125</text><text x="83" y="427" class="fact">in 106 other projects</text><text x="72" y="460" class="n" text-anchor="end">23</text><text x="83" y="460" class="fact">projects of my own</text>
-  <text x="384" y="394" class="n" text-anchor="end">6</text><text x="395" y="394" class="fact">days current streak</text><text x="384" y="427" class="n" text-anchor="end">6</text><text x="395" y="427" class="fact">days longest streak</text><text x="384" y="460" class="n" text-anchor="end">532</text><text x="395" y="460" class="fact">contributions in one day</text>
+  <text x="72" y="394" class="n" text-anchor="end">205</text><text x="83" y="394" class="fact">merged pull requests</text><text x="72" y="427" class="n" text-anchor="end">126</text><text x="83" y="427" class="fact">in 107 other projects</text><text x="72" y="460" class="n" text-anchor="end">23</text><text x="83" y="460" class="fact">projects of my own</text>
+  <text x="384" y="394" class="n" text-anchor="end">7</text><text x="395" y="394" class="fact">days current streak</text><text x="384" y="427" class="n" text-anchor="end">7</text><text x="395" y="427" class="fact">days longest streak</text><text x="384" y="460" class="n" text-anchor="end">534</text><text x="395" y="460" class="fact">contributions in one day</text>
 </svg>
