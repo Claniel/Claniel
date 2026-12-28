@@ -66,6 +66,6 @@
     <g class="eyes"><path d="M-6.5-34.5L-1.5-32Q-4-29.5-6.5-34.5ZM6.5-34.5L1.5-32Q4-29.5 6.5-34.5Z"/></g>
   </g>
   <text x="26" y="56" class="now" text-anchor="start">🎯 Focusing</text><text x="26" y="87" class="hint" text-anchor="start">My last 30 days on GitHub.</text><text x="26" y="109" class="hint" text-anchor="start">The busier the day, the taller the building.</text>
-  <rect x="0.0" y="306" width="364.6" height="7" fill="#b14bff"/><rect x="364.1" y="306" width="121.3" height="7" fill="#5b5cf0"/><rect x="484.9" y="306" width="76.6" height="7" fill="#ecdcff"/><rect x="561.0" y="306" width="66.0" height="7" fill="#f06be8"/><rect x="626.5" y="306" width="54.0" height="7" fill="#5a1fb0"/>
+  <rect x="0.0" y="306" width="363.2" height="7" fill="#b14bff"/><rect x="362.7" y="306" width="123.5" height="7" fill="#5b5cf0"/><rect x="485.6" y="306" width="76.3" height="7" fill="#ecdcff"/><rect x="561.4" y="306" width="65.7" height="7" fill="#f06be8"/><rect x="626.7" y="306" width="53.8" height="7" fill="#5a1fb0"/>
   <text x="340" y="342" class="langs" text-anchor="middle"><tspan fill="#b14bff">Python</tspan> 49%<tspan fill="#8f97ff" dx="17">HTML</tspan> 16%<tspan fill="#ecdcff" dx="17">JavaScript</tspan> 10%<tspan fill="#f06be8" dx="17">Swift</tspan> 9%<tspan fill="#a47be8" dx="17">Java</tspan> 7%</text>
 </svg>
