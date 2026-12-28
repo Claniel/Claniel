@@ -20,59 +20,23 @@ async function gql(query, variables = {}) {
   return data;
 }
 
-async function mergedElsewhere() {
-  const q = `is:pr is:merged is:public author:${USER} -user:${USER}`;
-  const repos = new Set();
-  let after = null;
-  let count = 0;
-  do {
-    const { search } = await gql(
-      `query($q:String!,$after:String){ search(type:ISSUE,query:$q,first:100,after:$after){ issueCount
-        pageInfo{ hasNextPage endCursor } nodes{ ... on PullRequest{ repository{ nameWithOwner } } } } }`, { q, after });
-    count = search.issueCount;
-    for (const n of search.nodes) if (n?.repository) repos.add(n.repository.nameWithOwner);
-    after = search.pageInfo.hasNextPage ? search.pageInfo.endCursor : null;
-  } while (after);
-  return { count, repos: repos.size };
-}
-
-// Every day since the account exists: the streaks, the best day and the last weeks for the skyline.
-async function history() {
-  const calendar = 'contributionCalendar{ weeks{ contributionDays{ date contributionCount } } }';
+// The last weeks for the skyline.
+async function lastDays() {
   const { user } = await gql(
-    `query($login:String!){ user(login:$login){ contributionsCollection{ contributionYears ${calendar} } } }`, { login: USER });
-  const daysOf = (c) => c.contributionCalendar.weeks.flatMap((w) => w.contributionDays);
-  const latest = daysOf(user.contributionsCollection);
-  const years = await Promise.all(user.contributionsCollection.contributionYears.map((y) => gql(
-    `query($login:String!,$from:DateTime!,$to:DateTime!){ user(login:$login){ contributionsCollection(from:$from,to:$to){ ${calendar} } } }`,
-    { login: USER, from: `${y}-01-01T00:00:00Z`, to: `${y}-12-31T23:59:59Z` }).then((d) => daysOf(d.user.contributionsCollection))));
-  const today = latest.at(-1).date;
-  const counts = new Map([...years.flat(), ...latest].map((d) => [d.date, d.contributionCount]));
-  const days = [...counts].filter(([date]) => date <= today).sort(([a], [b]) => (a < b ? -1 : 1));
-  const best = Math.max(0, ...days.map(([, n]) => n));
-  const lately = days.slice(-DAYS);
-  const active = days.map(([, n]) => n > 0);
-  let run = 0;
-  let longest = 0;
-  for (const on of active) {
-    run = on ? run + 1 : 0;
-    longest = Math.max(longest, run);
-  }
-  if (!active.at(-1)) active.pop(); // today is not over yet, so an empty today does not end the streak
-  const current = active.length - 1 - active.lastIndexOf(false);
-  return { current, longest, best, lately };
+    `query($login:String!){ user(login:$login){ contributionsCollection{
+      contributionCalendar{ weeks{ contributionDays{ date contributionCount } } } } } }`, { login: USER });
+  return user.contributionsCollection.contributionCalendar.weeks
+    .flatMap((w) => w.contributionDays).map((d) => [d.date, d.contributionCount]).slice(-DAYS);
 }
 
 async function load() {
-  const [{ user, merged }, elsewhere, days, status] = await Promise.all([
-    gql(`query($login:String!,$q:String!){
-      merged: search(type:ISSUE,query:$q){ issueCount }
+  const [{ user }, lately, status] = await Promise.all([
+    gql(`query($login:String!){
       user(login:$login){
-        repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){ totalCount
+        repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){
           nodes{ languages(first:10,orderBy:{field:SIZE,direction:DESC}){ edges{ size node{ name } } } } } } }`,
-      { login: USER, q: `is:pr is:merged is:public author:${USER}` }),
-    mergedElsewhere(),
-    history(),
+      { login: USER }),
+    lastDays(),
     // the status is a nice extra, the picture is still drawn without it
     gql(`query($login:String!){ user(login:$login){ status{ emojiHTML message expiresAt } } }`, { login: USER })
       .then((d) => d.user.status, () => null),
@@ -85,13 +49,12 @@ async function load() {
   const active = status && (!status.expiresAt || new Date(status.expiresAt) > new Date());
   return {
     status: active ? `${(status.emojiHTML || '').replace(/<[^>]*>/g, '').trim()} ${status.message || ''}`.trim() : '',
-    merged: merged.issueCount, elsewhere, own: user.repositories.totalCount, days, languages,
+    lately, languages,
   };
 }
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const clip = (s, n) => ([...s].length > n ? [...s].slice(0, n - 1).join('') + '…' : s);
-const plural = (n, one, many) => (n === 1 ? one : many);
 // the same day always gets the same building, so a refresh only changes what really changed
 function dice(seed) {
   let h = 2166136261;
@@ -104,7 +67,7 @@ function dice(seed) {
 }
 
 const W = 680;
-const H = 484;
+const H = 366;
 const GROUND = 306;
 const TALLEST = 160;
 const LOW = 14;
@@ -165,8 +128,8 @@ const cat = (x, y) => `<g transform="translate(${x} ${y})">
     <g class="eyes"><path d="M-6.5-34.5L-1.5-32Q-4-29.5-6.5-34.5ZM6.5-34.5L1.5-32Q4-29.5 6.5-34.5Z"/></g>
   </g>`;
 
-function draw({ status, merged, elsewhere, own, days, languages }, fonts) {
-  const { shapes, perch } = city(days.lately);
+function draw({ status, lately, languages }, fonts) {
+  const { shapes, perch } = city(lately);
   const moon = { x: Math.min(W - 84, Math.max(84, perch.x)), y: Math.min(112, Math.max(84, perch.y - 34)) };
   const textLeft = perch.x > W / 2;
   const tx = textLeft ? 26 : W - 26;
@@ -174,8 +137,8 @@ function draw({ status, merged, elsewhere, own, days, languages }, fonts) {
   const room = (textLeft ? moon.x : W - moon.x) - 58 - 26 - 14;
   const now = clip(status, Math.min(26, Math.floor(room / 18)));
   const hints = room > 360
-    ? [`My last ${days.lately.length} days on GitHub.`, 'The busier the day, the taller the building.']
-    : [`My last ${days.lately.length} days on GitHub.`, 'The busier the day,', 'the taller the building.'];
+    ? [`My last ${lately.length} days on GitHub.`, 'The busier the day, the taller the building.']
+    : [`My last ${lately.length} days on GitHub.`, 'The busier the day,', 'the taller the building.'];
   const sky = (now ? `<text x="${tx}" y="56" class="now" text-anchor="${anchor}">${esc(now)}</text>` : '') +
     hints.map((h, i) => `<text x="${tx}" y="${(now ? 87 : 48) + i * 22}" class="hint" text-anchor="${anchor}">${h}</text>`).join('');
 
@@ -193,21 +156,8 @@ function draw({ status, merged, elsewhere, own, days, languages }, fonts) {
   const names = languages.map((l, i) =>
     `<tspan fill="${SHADES[i].at(-1)}"${i ? ' dx="17"' : ''}>${esc(l.name)}</tspan> ${Math.max(1, Math.round(l.share * 100))}%`).join('');
 
-  const facts = [
-    [[merged, plural(merged, 'merged pull request', 'merged pull requests')],
-      [elsewhere.count, `in ${elsewhere.repos} other ${plural(elsewhere.repos, 'project', 'projects')}`],
-      [own, plural(own, 'project of my own', 'projects of my own')]],
-    [[days.current, plural(days.current, 'day current streak', 'days current streak')],
-      [days.longest, plural(days.longest, 'day longest streak', 'days longest streak')],
-      [days.best, 'contributions in one day']],
-  ];
-  const rows = facts.map((column, c) => column.map(([n, label], r) => {
-    const x = c ? 384 : 72;
-    const y = 394 + r * 33;
-    return `<text x="${x}" y="${y}" class="n" text-anchor="end">${n}</text><text x="${x + 11}" y="${y}" class="fact">${esc(label)}</text>`;
-  }).join('')).join('\n  ');
-  const summary = `${status ? `${USER} is ${status}. ` : ''}` + facts.flat().map(([n, l]) => `${n} ${l}`).join(', ') +
-    `. Languages: ${languages.map((l) => l.name).join(', ')}.`;
+  const summary = `${status ? `${USER} is ${status}. ` : ''}The last ${lately.length} days on GitHub as a night city. Languages: ` +
+    `${languages.map((l) => l.name).join(', ')}.`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(summary)}">
   <title>${esc(summary)}</title>
@@ -223,8 +173,6 @@ function draw({ status, merged, elsewhere, own, days, languages }, fonts) {
     .now { font-size: 31px; font-weight: 700; fill: #f3e8ff; }
     .hint { font-size: 17px; fill: #a98fd0; }
     .langs { font-size: 17.5px; fill: #a98fd0; }
-    .n { font-size: 24px; font-weight: 700; fill: #f3e8ff; }
-    .fact { font-size: 19.5px; }
     .far { fill: #240c4b; }
     .wall { fill: #0b0318; }
     .off { fill: #0b0318; }
@@ -248,7 +196,6 @@ function draw({ status, merged, elsewhere, own, days, languages }, fonts) {
   ${sky}
   ${road}
   <text x="${W / 2}" y="342" class="langs" text-anchor="middle">${names}</text>
-  ${rows}
 </svg>
 `;
 }
@@ -256,4 +203,4 @@ function draw({ status, merged, elsewhere, own, days, languages }, fonts) {
 const [card, ...fonts] = await Promise.all([load(),
   ...[500, 700].map((w) => readFile(new URL(`font/tektur-${w}.woff2`, import.meta.url), 'base64'))]);
 await writeFile(OUT, draw(card, fonts));
-console.log(JSON.stringify({ ...card, days: { ...card.days, lately: card.days.lately.map(([, n]) => n).join(' ') } }));
+console.log('Drawn.');
